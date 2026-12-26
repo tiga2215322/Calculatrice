@@ -1,6 +1,32 @@
-
-
 #include <stdio.h>
+
+
+
+// Fonction calcul
+float calcul(float a, float b, char op) {
+
+    switch(op) {
+
+        case '+':
+            return a + b;
+
+        case '-':
+            return a - b;
+
+        case '*':
+            return a * b;
+
+        case '/':
+            if(b != 0)
+                return a / b;
+            else
+                printf("Erreur division par zero!\n");
+                return 0;
+    }
+
+    return 0;
+}
+
 
 // hethi l'affichage miloul lil l'utilistauer
 void affichage() {
